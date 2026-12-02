@@ -512,6 +512,21 @@ const ENGLISH_TO_GERMAN = [
     "Your Class Link & Joining Details 💻✨" => "Dein Klassen-Link & Teilnahmeinformationen 💻✨",
     "A mindful hello {first_name} 🌿,\n\nYour class is coming up soon. ✨ Below you will find all the details you need to join the session and prepare for your practice.\n\n<strong>Class Details 🧘‍♀️</strong>\nDate: {date}\nTime: {time}\nClass Type: {course_type}\nLevel: {course_level}\n\n<strong>Zoom Details 💻</strong>\nJoin Link: {meeting_link}\n{access_details}\n\nTo join the class, you can either click directly on the Zoom link above, or open Zoom and enter the Meeting ID and Passcode manually. 🌱\n\nTo ensure a smooth and welcoming experience for everyone, please make sure to:<ul><li>Join using your real first and last name, so I can confirm your identity and welcome you into the session. 🤍</li><li>Keep your camera turned on during the class. 📹</li></ul>\nIf you experience any difficulties joining or have any questions, please reach out at {contact_email} and I’ll be happy to assist you. 🌿\n\nI’m looking forward to our upcoming session and sharing this practice with you. ✨\n\nWith gratitude,\nHelena 🌸" =>
         "Ein achtsames Hallo {first_name} 🌿,\n\ndeine Klasse findet bald statt. ✨ Nachfolgend findest du alle Informationen, die du benötigst, um an der Sitzung teilzunehmen und dich auf deine Praxis vorzubereiten.\n\n<strong>Klassendetails 🧘‍♀️</strong>\nDatum: {date}\nUhrzeit: {time}\nArt der Klasse: {course_type}\nLevel: {course_level}\n\n<strong>Zoom-Details 💻</strong>\nTeilnahmelink: {meeting_link}\n{access_details}\n\nUm an der Klasse teilzunehmen, kannst du entweder direkt auf den Zoom-Link oben klicken oder Zoom öffnen und die Meeting-ID sowie das Passwort manuell eingeben. 🌱\n\nDamit die Teilnahme für alle reibungslos und angenehm verläuft, bitte ich dich, Folgendes zu beachten:<ul><li>Trete mit deinem echten Vor- und Nachnamen bei, damit ich deine Identität bestätigen und dich persönlich in der Sitzung begrüßen kann. 🤍</li><li>Bitte lasse deine Kamera während der Klasse eingeschaltet. 📹</li></ul>\nFalls du Schwierigkeiten beim Beitreten hast oder Fragen auftreten, kannst du dich jederzeit unter {contact_email} bei mir melden. Ich helfe dir gerne weiter. 🌿\n\nIch freue mich auf unsere gemeinsame Praxis und darauf, diese Erfahrung mit dir zu teilen. ✨\n\nMit Dankbarkeit,\nHelena 🌸",
+    // Public place vs. full address (0.64.0)
+    "Default place shown on the website" =>
+        "Standard-Ort auf der Website",
+    "Default address" =>
+        "Standard-Adresse",
+    "e.g. Salzburg (Austria)" =>
+        "z. B. Salzburg (Austria)",
+    "Shown in the session list and on the session page. Empty = only \"In person\"." =>
+        "Wird in der Kursliste und auf der Kursseite angezeigt. Leer = nur „In Präsenz“.",
+    "Only for booked participants: in the booking confirmation, the reminder and the calendar file." =>
+        "Nur für gebuchte Teilnehmende: in der Buchungsbestätigung, der Erinnerung und der Kalenderdatei.",
+    "Place shown on the website" =>
+        "Ort auf der Website",
+    "Address" =>
+        "Adresse",
     // In person (0.63.0)
     "Online" =>
         "Online",
@@ -523,14 +538,10 @@ const ENGLISH_TO_GERMAN = [
         "Präsenz-Sessions",
     "Defaults for sessions held in person. A location or notes entered on a session itself take precedence." =>
         "Standardwerte für Sessions in Präsenz. Ein Ort oder Hinweise, die bei einer Session selbst eingetragen sind, haben Vorrang.",
-    "Default location" =>
-        "Standard-Ort",
     "Default notes for participants" =>
         "Standard-Hinweise für Teilnehmende",
     "Studio name, street, town" =>
         "Studio, Straße, Ort",
-    "Shown in the session list and sent with the booking confirmation." =>
-        "Wird in der Kursliste angezeigt und mit der Buchungsbestätigung verschickt.",
     "How to get there, doorbell, what to bring …" =>
         "Anfahrt, Klingel, was mitzubringen ist …",
     "Only for booked participants: in their emails and on the session page." =>

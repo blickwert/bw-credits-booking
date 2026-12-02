@@ -437,7 +437,7 @@ Note: with `0`, setting a default link afterwards does **not** email participant
 
 Every session is either **online (video call)** — the default, so existing sessions stay as they are — or **in person** (meta box *Format & Access*, meta `_bw_format` = `in_person`). Booking with credits, capacity, participant list and cancellation work the same for both; one session is one or the other, never both.
 
-An in-person session has a **location** (`_bw_location`, public: shown in the session list as "In person · location" and with `[bw_credits_course_info field="location"]`) and **notes for participants** (`_bw_location_notes`: directions, doorbell, what to bring — only in the emails and in `[bw_credits_course_access]` for booked participants). Defaults for both under *BW Credits → Settings → In-person sessions*; a value on the session wins.
+An in-person session has a **place shown on the website** (`_bw_location_public`, e.g. "Salzburg (Austria)": shown in the session list as "In person · place" and with `[bw_credits_course_info field="location"]`), a full **address** (`_bw_location`) and **notes for participants** (`_bw_location_notes`: directions, doorbell, what to bring). Address and notes are never shown publicly — only in the emails, the calendar file and `[bw_credits_course_access]` for booked participants. Defaults for all three under *BW Credits → Settings → In-person sessions*; a value on the session wins.
 
 For an in-person session:
 - the meeting link and access details resolve to empty — no access-details email, no link in the calendar file or the access box, even with a default link set
@@ -445,7 +445,7 @@ For an in-person session:
 - with *Send access details (hours before)* > 0, the **Location details (in person)** email goes out at that time (same cron and `access_sent_at` flag); with 0, or when someone books inside that window, the booking confirmation is all they get
 - the `.ics` file has the location as `LOCATION` and the notes in the description
 
-`[bw_credits_course_info field="format"]` prints "Online" or "In person"; the admin session list has a *Format* column.
+`[bw_credits_course_info field="format"]` prints "Online" or "In person · place"; the admin session list has a *Format* column.
 
 ### Language per customer
 
