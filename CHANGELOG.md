@@ -5,6 +5,12 @@ New entries from v0.17.0 onward are written in English — see [0.17.0](#0170--2
 
 ---
 
+## [0.64.0] – 2026-12-02
+
+### Changed
+- In-person sessions: the website no longer shows the full address. A new field "Place shown on the website" (e.g. "Salzburg (Austria)", default under Settings → In-person sessions) appears in the session list and with `[bw_credits_course_info field="location"]`; the full address only goes to booked participants (booking confirmation, reminder, calendar file, access box). Without a place, the list shows just "In person".
+- `[bw_credits_course_info field="format"]` now prints "Online" or "In person · place", so the session page can show the format too.
+
 ## [0.63.0] – 2026-11-25
 
 ### Added

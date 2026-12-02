@@ -848,6 +848,13 @@ check('in person: meeting link and access details resolve to empty (own and defa
 check('in person: location falls back to the default', BW_Metaboxes::get_location(42) === 'Default Studio');
 $GLOBALS['__postmeta'][42]['_bw_location'] = 'Own Studio';
 check('in person: the session\'s own location wins', BW_Metaboxes::get_location(42) === 'Own Studio');
+check('public place: nothing set -> empty, never the full address', BW_Metaboxes::get_public_location(42) === '' && !str_contains(BW_Metaboxes::format_label(42), 'Own Studio'));
+$GLOBALS['__options']['bw_default_location_public'] = 'Salzburg (Austria)';
+check('public place: falls back to the default', BW_Metaboxes::get_public_location(42) === 'Salzburg (Austria)');
+$GLOBALS['__postmeta'][42]['_bw_location_public'] = 'Thalgau';
+check('public place: the session\'s own place wins', BW_Metaboxes::get_public_location(42) === 'Thalgau');
+check('format_label(): in person shows only the public place', str_ends_with(BW_Metaboxes::format_label(42), ' · Thalgau') && !str_contains(BW_Metaboxes::format_label(42), 'Own Studio'));
+check('placeholders(): {location} in the emails is still the full address', BW_Emails::placeholders(1, 42)['{location}'] === 'Own Studio');
 $GLOBALS['__postmeta'][42]['_bw_format'] = 'something-else';
 check('get_format(): an unknown value counts as online', BW_Metaboxes::get_format(42) === 'online' && BW_Metaboxes::get_meeting_link(42) === 'https://zoom.test/own');
 

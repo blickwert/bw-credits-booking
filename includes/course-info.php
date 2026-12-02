@@ -9,7 +9,8 @@ if (!defined('ABSPATH')) exit;
  * single template can be built from plain Elementor widgets:
  *   type, type_description, level, level_description, language,
  *   start, date, time, duration, detail, calendar,
- *   format (Online / In person), location (in-person sessions only)
+ *   format ("Online" / "In person · Salzburg (Austria)"), location (the public place only —
+ *   the full address is never printed here, it goes to booked participants by email)
  * Without course_id it uses the current post.
  *
  * Featured image: the image (ACF "img") of the session's course type becomes
@@ -63,8 +64,8 @@ class BW_Course_Info {
             case 'duration':          return esc_html(self::duration($slot_id));
             case 'detail':            return self::is_auto_content($slot_id) ? '' : self::rich((string) get_post_field('post_content', $slot_id));
             case 'calendar':          return self::calendar($slot_id);
-            case 'format':            return esc_html(BW_Metaboxes::is_in_person($slot_id) ? bw_text('course_list.format.in_person') : bw_text('course_list.format.online'));
-            case 'location':          return esc_html(BW_Metaboxes::get_location($slot_id));
+            case 'format':            return esc_html(BW_Metaboxes::format_label($slot_id));
+            case 'location':          return esc_html(BW_Metaboxes::get_public_location($slot_id));
         }
         return '';
     }

@@ -516,8 +516,8 @@ msgid "Templates"
 msgstr ""
 
 #: includes/admin-pages.php:54
-#: includes/metaboxes.php:619
-#: includes/metaboxes.php:664
+#: includes/metaboxes.php:656
+#: includes/metaboxes.php:701
 #: includes/emails.php:769
 #: includes/emails.php:1116
 #: includes/emails.php:1145
@@ -557,7 +557,7 @@ msgid "Utilization"
 msgstr ""
 
 #: includes/admin-pages.php:167
-#: includes/metaboxes.php:462
+#: includes/metaboxes.php:499
 msgid "Actions"
 msgstr ""
 
@@ -566,7 +566,7 @@ msgid "overbooked"
 msgstr ""
 
 #: includes/admin-pages.php:202
-#: includes/metaboxes.php:282
+#: includes/metaboxes.php:311
 msgid "Participants"
 msgstr ""
 
@@ -598,16 +598,16 @@ msgid "Customer"
 msgstr ""
 
 #: includes/admin-pages.php:284
-#: includes/metaboxes.php:460
-#: includes/metaboxes.php:685
+#: includes/metaboxes.php:497
+#: includes/metaboxes.php:722
 msgid "Booked on"
 msgstr ""
 
 #: includes/admin-pages.php:285
 #: includes/admin-pages.php:543
 #: includes/admin-pages.php:728
-#: includes/metaboxes.php:461
-#: includes/metaboxes.php:686
+#: includes/metaboxes.php:498
+#: includes/metaboxes.php:723
 msgid "Status"
 msgstr ""
 
@@ -677,14 +677,14 @@ msgid "No users found."
 msgstr ""
 
 #: includes/admin-pages.php:463
-#: includes/metaboxes.php:458
-#: includes/metaboxes.php:683
+#: includes/metaboxes.php:495
+#: includes/metaboxes.php:720
 msgid "Name"
 msgstr ""
 
 #: includes/admin-pages.php:464
-#: includes/metaboxes.php:459
-#: includes/metaboxes.php:684
+#: includes/metaboxes.php:496
+#: includes/metaboxes.php:721
 msgid "Email"
 msgstr ""
 
@@ -787,7 +787,7 @@ msgid "Booking created."
 msgstr ""
 
 #: includes/admin-pages.php:626
-#: includes/metaboxes.php:642
+#: includes/metaboxes.php:679
 msgid "Booking cancelled."
 msgstr ""
 
@@ -932,203 +932,225 @@ msgstr ""
 msgid "Credit revoked."
 msgstr ""
 
-#: includes/metaboxes.php:188
+#: includes/metaboxes.php:202
 msgid "Online Access"
 msgstr ""
 
-#: includes/metaboxes.php:189
+#: includes/metaboxes.php:203
 msgid "Defaults for online sessions. A meeting link or access details entered on a session itself take precedence."
 msgstr ""
 
-#: includes/metaboxes.php:192
+#: includes/metaboxes.php:206
 msgid "Same access for every session"
 msgstr ""
 
-#: includes/metaboxes.php:193
+#: includes/metaboxes.php:207
 msgid "Default meeting link"
 msgstr ""
 
-#: includes/metaboxes.php:194
+#: includes/metaboxes.php:208
 msgid "Default access details / notes"
 msgstr ""
 
-#: includes/metaboxes.php:195
+#: includes/metaboxes.php:209
 msgid "Send access details (hours before)"
 msgstr ""
 
-#: includes/metaboxes.php:206
+#: includes/metaboxes.php:224
 msgid "In-person sessions"
 msgstr ""
 
-#: includes/metaboxes.php:207
+#: includes/metaboxes.php:225
 msgid "Defaults for sessions held in person. A location or notes entered on a session itself take precedence."
 msgstr ""
 
-#: includes/metaboxes.php:210
-msgid "Default location"
+#: includes/metaboxes.php:228
+msgid "Default place shown on the website"
 msgstr ""
 
-#: includes/metaboxes.php:211
+#: includes/metaboxes.php:229
+msgid "Default address"
+msgstr ""
+
+#: includes/metaboxes.php:230
 msgid "Default notes for participants"
 msgstr ""
 
-#: includes/metaboxes.php:219
-#: includes/metaboxes.php:351
-msgid "Studio name, street, town"
-msgstr ""
-
-#: includes/metaboxes.php:221
-#: includes/metaboxes.php:352
-msgid "Shown in the session list and sent with the booking confirmation."
-msgstr ""
-
-#: includes/metaboxes.php:228
-#: includes/metaboxes.php:357
-msgid "How to get there, doorbell, what to bring …"
-msgstr ""
-
-#: includes/metaboxes.php:231
-#: includes/metaboxes.php:358
-msgid "Only for booked participants: in their emails and on the session page."
+#: includes/metaboxes.php:238
+#: includes/metaboxes.php:382
+msgid "e.g. Salzburg (Austria)"
 msgstr ""
 
 #: includes/metaboxes.php:240
+#: includes/metaboxes.php:383
+msgid "Shown in the session list and on the session page. Empty = only \"In person\"."
+msgstr ""
+
+#: includes/metaboxes.php:248
+#: includes/metaboxes.php:388
+msgid "Studio name, street, town"
+msgstr ""
+
+#: includes/metaboxes.php:250
+#: includes/metaboxes.php:389
+msgid "Only for booked participants: in the booking confirmation, the reminder and the calendar file."
+msgstr ""
+
+#: includes/metaboxes.php:257
+#: includes/metaboxes.php:394
+msgid "How to get there, doorbell, what to bring …"
+msgstr ""
+
+#: includes/metaboxes.php:260
+#: includes/metaboxes.php:395
+msgid "Only for booked participants: in their emails and on the session page."
+msgstr ""
+
+#: includes/metaboxes.php:269
 msgid "Use the meeting link and access details below for all sessions"
 msgstr ""
 
-#: includes/metaboxes.php:242
+#: includes/metaboxes.php:271
 msgid "New sessions start with these values in their own fields; sessions without values of their own use them as well. Untick if every session has its own link."
 msgstr ""
 
-#: includes/metaboxes.php:251
+#: includes/metaboxes.php:280
 msgid "Used for every session that has no meeting link of its own."
 msgstr ""
 
-#: includes/metaboxes.php:258
-#: includes/metaboxes.php:387
+#: includes/metaboxes.php:287
+#: includes/metaboxes.php:424
 msgid "Meeting ID, password, dial-in numbers …"
 msgstr ""
 
-#: includes/metaboxes.php:261
+#: includes/metaboxes.php:290
 msgid "Used for every session that has no access details of its own."
 msgstr ""
 
-#: includes/metaboxes.php:270
+#: includes/metaboxes.php:299
 msgid "When participants receive the access details email. 0 = immediately, as soon as a meeting link is available. Otherwise this many hours before the session starts — bookings made later receive it right away."
 msgstr ""
 
-#: includes/metaboxes.php:280
+#: includes/metaboxes.php:309
 msgid "Capacity"
 msgstr ""
 
-#: includes/metaboxes.php:281
+#: includes/metaboxes.php:310
 msgid "Format & Access"
 msgstr ""
 
-#: includes/metaboxes.php:301
+#: includes/metaboxes.php:330
 msgid "Maximum participants"
 msgstr ""
 
-#: includes/metaboxes.php:308
+#: includes/metaboxes.php:337
 msgid "Leave empty to use the default (%s) from settings."
 msgstr ""
 
-#: includes/metaboxes.php:315
+#: includes/metaboxes.php:344
 msgid "Booked:"
 msgstr ""
 
-#: includes/metaboxes.php:318
+#: includes/metaboxes.php:347
 msgid "Overbooked"
 msgstr ""
 
-#: includes/metaboxes.php:318
+#: includes/metaboxes.php:347
 msgid "capacity is below the number of existing bookings."
 msgstr ""
 
-#: includes/metaboxes.php:320
+#: includes/metaboxes.php:349
 msgid "Calculated automatically and cannot be edited directly."
 msgstr ""
 
-#: includes/metaboxes.php:342
+#: includes/metaboxes.php:373
 #: includes/admin.php:137
 msgid "Format"
 msgstr ""
 
-#: includes/metaboxes.php:343
+#: includes/metaboxes.php:374
 msgid "Online (video call)"
 msgstr ""
 
-#: includes/metaboxes.php:355
+#: includes/metaboxes.php:380
+msgid "Place shown on the website"
+msgstr ""
+
+#: includes/metaboxes.php:386
+msgid "Address"
+msgstr ""
+
+#: includes/metaboxes.php:392
 msgid "Notes for participants"
 msgstr ""
 
-#: includes/metaboxes.php:361
-#: includes/metaboxes.php:391
+#: includes/metaboxes.php:398
+#: includes/metaboxes.php:428
 msgid "Leave empty to use the default from Settings (shown in grey)."
 msgstr ""
 
-#: includes/metaboxes.php:367
+#: includes/metaboxes.php:404
 msgid "The booking confirmation contains the location. %d hours before the session starts, participants receive a reminder with the location and notes."
 msgstr ""
 
-#: includes/metaboxes.php:371
+#: includes/metaboxes.php:408
 msgid "The booking confirmation contains the location and notes. No meeting link is sent."
 msgstr ""
 
-#: includes/metaboxes.php:378
+#: includes/metaboxes.php:415
 msgid "Meeting link"
 msgstr ""
 
-#: includes/metaboxes.php:385
+#: includes/metaboxes.php:422
 msgid "Access details / notes"
 msgstr ""
 
-#: includes/metaboxes.php:398
+#: includes/metaboxes.php:435
 msgid "The access details are sent to all participants automatically %d hours before the session starts. Anyone who books later receives them right away."
 msgstr ""
 
-#: includes/metaboxes.php:402
+#: includes/metaboxes.php:439
 msgid "As soon as a link is saved here for the first time, the access details are sent to all participants automatically. Anyone who books afterwards receives them directly with the booking confirmation."
 msgstr ""
 
-#: includes/metaboxes.php:413
+#: includes/metaboxes.php:450
 msgid "Resend access details to all participants?"
 msgstr ""
 
-#: includes/metaboxes.php:414
+#: includes/metaboxes.php:451
 msgid "Resend access details"
 msgstr ""
 
-#: includes/metaboxes.php:416
+#: includes/metaboxes.php:453
 msgid "Only necessary if the link has changed since."
 msgstr ""
 
-#: includes/metaboxes.php:445
+#: includes/metaboxes.php:482
 msgid "No bookings for this session yet."
 msgstr ""
 
-#: includes/metaboxes.php:457
-#: includes/metaboxes.php:682
+#: includes/metaboxes.php:494
+#: includes/metaboxes.php:719
 msgid "No."
 msgstr ""
 
-#: includes/metaboxes.php:495
+#: includes/metaboxes.php:532
 msgid "Cancel booking? A consumed credit will be refunded."
 msgstr ""
 
-#: includes/metaboxes.php:519
+#: includes/metaboxes.php:556
 msgid "Attendance list as CSV"
 msgstr ""
 
-#: includes/metaboxes.php:657
+#: includes/metaboxes.php:694
 msgid "Marked as no-show."
 msgstr ""
 
-#: includes/metaboxes.php:658
+#: includes/metaboxes.php:695
 msgid "No-show mark removed."
 msgstr ""
 
-#: includes/course-info.php:133
+#: includes/course-info.php:134
 msgid "%d min."
 msgstr ""
 
