@@ -150,12 +150,15 @@ class BW_Course_Info {
     /** Saves outside the ACF form (REST, quick edit, import). */
     public static function on_save_post($post_id, $post = null) {
         if (wp_is_post_revision($post_id) || wp_is_post_autosave($post_id)) return;
+        // Without ACF there is no acf/save_post: take the featured image from the type here.
+        if (class_exists('BW_Session_Fields') && BW_Session_Fields::active()) self::sync_slot((int) $post_id);
         self::sync_content((int) $post_id);
     }
 
     /** A type, level or language was edited (e.g. its description) → update the content of its sessions. */
     public static function on_term_edited($term_id, $tt_id = 0, $taxonomy = '') {
         if (!in_array($taxonomy, ['course_type', 'course_level', 'course_lang'], true)) return;
+        if ($taxonomy === 'course_type' && class_exists('BW_Session_Fields') && BW_Session_Fields::active()) self::sync_type_term((int) $term_id);
 
         foreach (self::slot_ids(['taxonomy' => $taxonomy, 'field' => 'term_id', 'terms' => [(int) $term_id]]) as $slot_id) {
             self::sync_content((int) $slot_id);

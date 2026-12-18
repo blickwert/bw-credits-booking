@@ -164,6 +164,7 @@ function bw_scan_default_files(): array {
     return [
         'includes/admin-pages.php',
         'includes/metaboxes.php',
+        'includes/session-fields.php',
         'includes/course-info.php',
         'includes/purchase-limit.php',
         'includes/settings.php',
