@@ -518,7 +518,6 @@
       else url.searchParams.delete(key);
     });
     window.history.pushState(null, "", url.toString());
-    shownSearch = url.search;
   }
 
   function onCourseFilterChange(e) {
@@ -545,10 +544,5 @@
 
   // Filtering changes the URL via pushState — back/forward should show
   // what was actually there, so just reload rather than re-deriving state.
-  // Only when the query string differs: a click on an anchor (#section) also
-  // fires popstate and must scroll, not reload the page.
-  let shownSearch = window.location.search;
-  window.addEventListener("popstate", function () {
-    if (window.location.search !== shownSearch) window.location.reload();
-  });
+  window.addEventListener("popstate", function () { window.location.reload(); });
 })();
