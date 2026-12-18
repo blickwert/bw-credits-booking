@@ -5,6 +5,11 @@ New entries from v0.17.0 onward are written in English — see [0.17.0](#0170--2
 
 ---
 
+## [0.65.1] – 2026-12-18
+
+### Fixed
+- A click on an anchor link (`#section`) on a page with the course list no longer reloads the page. The `popstate` handler now reloads only when the query string (course filter) differs from what is shown.
+
 ## [0.65.0] – 2026-12-18
 
 ### Added
