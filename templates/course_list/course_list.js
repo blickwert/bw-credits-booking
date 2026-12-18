@@ -58,6 +58,9 @@ async function fetchCourseList(wrap) {
   wrap.classList.remove("is-loading");
 }
 
+// The query string the page currently shows (see the popstate handler below).
+let shownSearch = window.location.search;
+
 function updateCourseListUrl(params) {
   const url = new URL(window.location.href);
   ["bw_type", "bw_level", "bw_lang"].forEach(function (key) {
@@ -66,6 +69,7 @@ function updateCourseListUrl(params) {
     else url.searchParams.delete(key);
   });
   window.history.pushState(null, "", url.toString());
+  shownSearch = url.search;
 }
 
 function onCourseFilterChange(e) {
@@ -92,4 +96,8 @@ document.addEventListener("change", onCourseFilterChange);
 
 // Filtering changes the URL via pushState — back/forward should show
 // what was actually there, so just reload rather than re-deriving state.
-window.addEventListener("popstate", function () { window.location.reload(); });
+// Only when the query string differs: a click on an anchor (#section) also
+// fires popstate and must scroll, not reload the page.
+window.addEventListener("popstate", function () {
+  if (window.location.search !== shownSearch) window.location.reload();
+});
