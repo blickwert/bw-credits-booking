@@ -544,7 +544,7 @@ msgid "Session"
 msgstr ""
 
 #: includes/admin-pages.php:164
-#: includes/admin.php:132
+#: includes/admin.php:140
 msgid "Title"
 msgstr ""
 
@@ -1064,7 +1064,7 @@ msgid "Calculated automatically and cannot be edited directly."
 msgstr ""
 
 #: includes/metaboxes.php:373
-#: includes/admin.php:137
+#: includes/admin.php:145
 msgid "Format"
 msgstr ""
 
@@ -1148,6 +1148,40 @@ msgstr ""
 
 #: includes/metaboxes.php:695
 msgid "No-show mark removed."
+msgstr ""
+
+#: includes/session-fields.php:105
+msgid "Date & duration"
+msgstr ""
+
+#: includes/session-fields.php:115
+#: includes/admin.php:141
+msgid "Start"
+msgstr ""
+
+#: includes/session-fields.php:119
+msgid "Time zone: %s"
+msgstr ""
+
+#: includes/session-fields.php:124
+msgid "Duration (minutes)"
+msgstr ""
+
+#: includes/session-fields.php:193
+msgid "Choose image"
+msgstr ""
+
+#: includes/session-fields.php:194
+msgid "Remove"
+msgstr ""
+
+#: includes/session-fields.php:195
+msgid "Sessions of this type get it as their featured image unless one was chosen by hand."
+msgstr ""
+
+#: includes/session-fields.php:201
+#: includes/session-fields.php:206
+msgid "Image"
 msgstr ""
 
 #: includes/course-info.php:134
@@ -1352,11 +1386,7 @@ msgstr ""
 msgid "Membership (monthly)"
 msgstr ""
 
-#: includes/admin.php:133
-msgid "Start"
-msgstr ""
-
-#: includes/admin.php:135
+#: includes/admin.php:143
 msgid "Type"
 msgstr ""
 
@@ -1690,64 +1720,64 @@ msgstr ""
 msgid "Completed automatically: the order consists only of credit products."
 msgstr ""
 
-#: bw-credits-booking.php:220
+#: bw-credits-booking.php:221
 msgid "booking_id missing (button needs data-booking-id)"
 msgstr ""
 
-#: bw-credits-booking.php:223
+#: bw-credits-booking.php:224
 msgid "%s your time"
 msgstr ""
 
-#: bw-credits-booking.php:224
+#: bw-credits-booking.php:225
 msgid "Your local time"
 msgstr ""
 
-#: bw-credits-booking.php:225
+#: bw-credits-booking.php:226
 msgid "Book"
 msgstr ""
 
-#: bw-credits-booking.php:227
+#: bw-credits-booking.php:228
 msgid "Request failed (%d)"
 msgstr ""
 
-#: bw-credits-booking.php:427
+#: bw-credits-booking.php:428
 msgid "Deleted user #%d"
 msgstr ""
 
-#: bw-credits-booking.php:496
-#: bw-credits-booking.php:724
+#: bw-credits-booking.php:497
+#: bw-credits-booking.php:725
 msgid "User not found."
 msgstr ""
 
-#: bw-credits-booking.php:499
+#: bw-credits-booking.php:500
 msgid "Amount must be between 1 and 500."
 msgstr ""
 
-#: bw-credits-booking.php:509
+#: bw-credits-booking.php:510
 msgid "Credit grant failed."
 msgstr ""
 
-#: bw-credits-booking.php:528
+#: bw-credits-booking.php:529
 msgid "Credit not found or already used."
 msgstr ""
 
-#: bw-credits-booking.php:1088
+#: bw-credits-booking.php:1089
 msgid "Status could not be changed."
 msgstr ""
 
-#: bw-credits-booking.php:1677
+#: bw-credits-booking.php:1678
 msgid "slot_id is missing."
 msgstr ""
 
-#: bw-credits-booking.php:1684
+#: bw-credits-booking.php:1685
 msgid "Booked."
 msgstr ""
 
-#: bw-credits-booking.php:1692
+#: bw-credits-booking.php:1693
 msgid "booking_id is missing."
 msgstr ""
 
-#: bw-credits-booking.php:1699
+#: bw-credits-booking.php:1700
 msgid "Cancelled."
 msgstr ""
 

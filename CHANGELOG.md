@@ -5,6 +5,15 @@ New entries from v0.17.0 onward are written in English — see [0.17.0](#0170--2
 
 ---
 
+## [0.65.0] – 2026-12-18
+
+### Added
+- Works **without ACF**: when Advanced Custom Fields is not active, a "Date & duration" box on the session edits `start_datetime` and `duration`, and course types and levels get an "Image" field (term meta `img`). Same meta keys as before, so existing data needs no migration. Filter `bw_session_fields` to force it on or off.
+- `start_datetime`, `duration` and the term meta `img` are registered for the REST API; sessions created through REST get their title, featured image and content right after the terms are set.
+
+### Changed
+- Without ACF, the session title, the featured image from the course type and the generated content follow on a normal save (previously only after `acf/save_post`). Sites with ACF behave as before.
+
 ## [0.64.0] – 2026-12-02
 
 ### Changed

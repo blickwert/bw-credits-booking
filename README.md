@@ -1,6 +1,6 @@
 # BW Credits + Bookings
 
-WordPress plugin for yoga studios: WooCommerce credit balances + a course booking system based on ACF-managed `course_slot` posts.
+WordPress plugin for yoga studios: WooCommerce credit balances + a course booking system based on `course_slot` posts (with or without ACF).
 
 ## What the plugin does
 
@@ -13,7 +13,7 @@ Customers buy credit packages (e.g. a 10-pack) through WooCommerce. Each credit 
 | WordPress | ≥ 6.0 |
 | PHP | ≥ 7.4 |
 | WooCommerce | ≥ 7.0 |
-| Advanced Custom Fields (ACF) | any |
+| Advanced Custom Fields (ACF) *(optional since 0.65.0)* | any |
 | Paid Memberships Pro *(optional)* | any |
 
 ## Installation
@@ -93,9 +93,17 @@ Three more small utility shortcodes for the product page (`includes/product-pric
 
 `[bw_product_price]` — the product's plain active price (sale price if it's on sale), formatted with `wc_price()`, e.g. `29,90 €`. An actual price of `0` is shown as `0,00 €`; empty string only if the product has no price set at all.
 
-## ACF dependency
+## ACF dependency (optional)
 
-The plugin only needs ACF for **one** field on the chosen post type
+**Without ACF** (since 0.65.0, `includes/session-fields.php`) the plugin edits
+these fields itself: a *Date & duration* box on the session (`start_datetime`,
+`duration` in minutes) and an *Image* field on course types and levels (term
+meta `img`). Same meta keys as the ACF fields below, so data from an ACF site
+works unchanged. All three are registered for the REST API, so sessions and
+terms can be created or imported there. The filter `bw_session_fields`
+(default: on when ACF is not loaded) forces it on or off.
+
+**With ACF**, the plugin reads one field on the chosen post type
 (*BW Credits → Settings → Course session post type*):
 
 | Field name | Type | Description |
@@ -169,7 +177,7 @@ One value of a session, so the single-session Elementor template can be built fr
 
 **WPML:** with the taxonomies `course_type`, `course_level` and `course_lang` set to *translatable*, names and descriptions come out in the current language while the sessions themselves stay untranslated.
 
-**Featured image:** a session's featured image is taken from its course type (the term's ACF image `img`) when the session is saved and when the type's image changes; existing sessions are filled once after the update. A featured image chosen by hand is never replaced.
+**Featured image:** a session's featured image is taken from its course type (the term meta `img`, an ACF image field or the plugin's own field without ACF) when the session is saved and when the type's image changes; existing sessions are filled once after the update. A featured image chosen by hand is never replaced.
 
 #### `[bw_credits_course_access]`
 Meeting link and access details. **Visible only to logged-in users with an active booking for this session** — without a booking, nothing is output, not even a hint that the link exists.

@@ -77,7 +77,8 @@ add_action('woocommerce_admin_process_product_object', function ($product) {
  * the session list and booking list, so it was redundant in the title.
  * ========================================================= */
 
-add_action('acf/save_post', function ($post_id) use ($bw_slot_pt) {
+function bw_cs_sync_slot_title($post_id) {
+    $bw_slot_pt = BW_Settings::get_slot_post_type();
     if (get_post_type($post_id) !== $bw_slot_pt) return;
 
     static $running = [];
@@ -97,6 +98,13 @@ add_action('acf/save_post', function ($post_id) use ($bw_slot_pt) {
     ]);
 
     $running[$post_id] = false;
+}
+add_action('acf/save_post', 'bw_cs_sync_slot_title', 20);
+
+// Without ACF (includes/session-fields.php) the same after a normal save.
+add_action('save_post', function ($post_id) {
+    if (wp_is_post_revision($post_id) || wp_is_post_autosave($post_id)) return;
+    if (class_exists('BW_Session_Fields') && BW_Session_Fields::active()) bw_cs_sync_slot_title($post_id);
 }, 20);
 
 /* =========================================================
